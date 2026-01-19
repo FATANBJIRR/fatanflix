@@ -1,0 +1,48 @@
+version: '3.8'
+
+services:
+  db:
+    image: postgres:14-alpine
+    container_name: topup-db
+    restart: always
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: topupgamedb
+    ports:
+      - '5432:5432'
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+  server:
+    build:
+      context: ./server
+      dockerfile: Dockerfile
+    container_name: topup-server
+    restart: always
+    depends_on:
+      - db
+    ports:
+      - '5000:5000'
+    environment:
+      DATABASE_URL: ${DATABASE_URL:-postgresql://postgres:password@db:5432/topupgamedb?schema=public}
+      JWT_SECRET: ${JWT_SECRET:-your-super-secret-key}
+    command: >
+      sh -c "npx prisma migrate deploy &&
+             node index.js"
+
+  client:
+    build:
+      context: ./client
+      dockerfile: Dockerfile
+    container_name: topup-client
+    restart: always
+    depends_on:
+      - server
+    ports:
+      - '3000:3000'
+    environment:
+      - NODE_ENV=production
+
+volumes:
+  postgres_data:
