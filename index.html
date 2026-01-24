@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUKU Coffee Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header id="navbar">
+        <div class="container">
+            <div class="logo">
+                <img src="https://www.tuku.coffee/_next/static/media/logo.170b59c7.webp" alt="TUKU Logo" id="nav-logo">
+            </div>
+            <nav id="nav-links">
+                <ul>
+                    <li><a href="#">Tentang</a></li>
+                    <li><a href="#">Lokasi</a></li>
+                    <li><a href="#">Surat Kabar</a></li>
+                    <li><a href="#">Galeri</a></li>
+                    <li><a href="#" class="lang">ID</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-subtitle">10 tahun</p>
+            <h1 class="hero-title">langkah bersama</h1>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <h2 class="section-title">TOKO TUKU COFFEE</h2>
+            <p class="section-subtitle">Lini Produk Toko Kopi TUKU</p>
+
+            <div class="product-categories" id="product-categories">
+                <button class="category-btn active" data-category="all">Semua</button>
+                <button class="category-btn" data-category="white">White-Milk</button>
+                <button class="category-btn" data-category="black">Black</button>
+                <button class="category-btn" data-category="non-coffee">Non-Coffee</button>
+                <button class="category-btn" data-category="tukudapan">Tukudapan</button>
+            </div>
+
+            <div class="product-grid" id="product-grid">
+                <!-- White-Milk -->
+                <div class="product-card" data-category="white">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/icon/01HYD0GVRK8B6ZP36M92GH4XD4.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061037Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=93ebd0d8b776ffb1bbef91a96dfc5ea6817db1d013821d79ba5db9cac6448976" alt="Kopi Susu Tetangga">
+                    <h3>Kopi Susu Tetangga</h3>
+                </div>
+                <div class="product-card" data-category="white">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/icon/01HYD0QMZJES26ZHVQ77NH90B2.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061037Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=9ce653f4d1fd309e17a7bc438378a02ab2f2455a7d7c003f0d9e756f4eb42d74" alt="Latte">
+                    <h3>Latte</h3>
+                </div>
+                <div class="product-card" data-category="white">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/icon/01HYD29J3NBZ76P7KDY2X774C9.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061037Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=b6390acac8775b1f3b25e6c2a6ae505ee05a26c5d15132dd5497e17781de0622" alt="Cappucino">
+                    <h3>Cappucino</h3>
+                </div>
+                <div class="product-card" data-category="white">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/icon/01HYD0V4W3EAY88XBZ0WST2SAY.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061037Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=eb72773f8db702df66ed344f65329c69bb401ea67d113e4023763137378abd99" alt="Mocha">
+                    <h3>Mocha</h3>
+                </div>
+
+                <!-- Black -->
+                <div class="product-card" data-category="black">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/ingredients/01HRXSYE47812DFKC8YTX58YCK.svg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061038Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ac39f8ba47fa18453bd99e020d8f3a3bfe183375566384b2a811b4792e38b874" alt="Espresso">
+                    <h3>Espresso</h3>
+                </div>
+                <div class="product-card" data-category="black">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/ingredients/01HXGDYWZQ8BVJ6P1687RYFGWK.svg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061038Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=aa7bd6a610f87fa72f1bb86b159a6366873b1d97f9096f227d348d72bd91a092" alt="Cold Drip">
+                    <h3>Cold Drip</h3>
+                </div>
+
+                <!-- Non-Coffee -->
+                <div class="product-card" data-category="non-coffee">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/ingredients/01HXGE0Q9X8HXATFH2SN7A8CE3.svg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061038Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=cb9f35bbadfdd2c0eea1b2e4c939386df9c24c5a64d1b9afd8dc3d73ca42e215" alt="Chocolate">
+                    <h3>Chocolate</h3>
+                </div>
+                <div class="product-card" data-category="non-coffee">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/ingredients/01HXGE7WK3G5TS4BHFW4WWE2Z8.svg?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061038Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=95969b693f39316e82ef57d181c0cddb7a7776c3edd22ea2b00c4a9cd369a00d" alt="Tea">
+                    <h3>Tea</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="community">
+        <div class="container">
+            <h2 class="section-title">Berawal dari warga,<br>berakhir jadi keluarga</h2>
+            <p class="swipe-hint">&lt;&lt; Geser untuk lihat lainnya &gt;&gt;</p>
+            <div class="community-scroll" id="community-scroll">
+                <div class="community-item">
+                    <img src="https://www.tuku.coffee/images/tetangga/01_anak_sepeda_(ASEP)_vida_bekasi.webp" alt="Anak Sepeda">
+                    <p>Anak Sepeda (ASEP) Vida Bekasi</p>
+                </div>
+                <div class="community-item">
+                    <img src="https://www.tuku.coffee/images/tetangga/02_juru_parkir_karang_tengah.webp" alt="Juru Parkir">
+                    <p>Juru Parkir Karang Tengah</p>
+                </div>
+                <div class="community-item">
+                    <img src="https://www.tuku.coffee/images/tetangga/03_ibu-ibu_tetangga_tuku_bsd.webp" alt="Ibu-ibu">
+                    <p>Ibu-ibu Tetangga Tuku BSD</p>
+                </div>
+                <div class="community-item">
+                    <img src="https://www.tuku.coffee/images/tetangga/04_tetangga_tuku_kecil_cipete.webp" alt="Tetangga Cipete">
+                    <p>Tetangga Tuku Kecil Cipete</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="merchandise">
+        <div class="container">
+            <h2 class="section-title">LINI PRODUK TOSERBAKU</h2>
+            <div class="merch-grid">
+                <div class="merch-card">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/toserba_image/01HRY7X23QV2CQD7BBYV7QHBV5.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061037Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=ae8bae07b5b72bf2ad16e0c2ec474bafad18ca8cd060593951f4c5ba72d0cdb8" alt="Botol Minum">
+                    <div class="merch-info">
+                        <h3>Botol Minum Tetangga Tuku Donat</h3>
+                        <p class="price">Rp 70.000</p>
+                        <a href="https://www.tokopedia.com/tokokopituku" class="buy-btn" target="_blank">Beli sekarang</a>
+                    </div>
+                </div>
+                <div class="merch-card">
+                    <img src="https://tuku-website.s3.ap-southeast-1.amazonaws.com/toserba_image/01HRY7VGT8XX3PTJW83SZR4PHM.png?X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZSCTAMUXOMAT6M6Y/20260124/ap-southeast-1/s3/aws4_request&X-Amz-Date=20260124T061037Z&X-Amz-SignedHeaders=host&X-Amz-Expires=86400&X-Amz-Signature=f65a931790c71c233676e077cc6cd863d9e79bd9c9f27c0bc2fedff20159ae9c" alt="Tas Terpal">
+                    <div class="merch-info">
+                        <h3>Tas Terpal TUKU</h3>
+                        <p class="price">Rp 100.000</p>
+                        <a href="https://www.tokopedia.com/tokokopituku" class="buy-btn" target="_blank">Beli sekarang</a>
+                    </div>
+                </div>
+            </div>
+            <div class="center-btn">
+                <a href="https://www.tokopedia.com/tokokopituku" class="katalog-btn" target="_blank">Katalog Selengkapnya</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="locations">
+        <div class="location-banner">
+            <img src="https://www.tuku.coffee/_next/static/media/store.6385c003.png" alt="Store">
+            <div class="location-content">
+                <h3>Cek Lokasi Tuku Terdekat</h3>
+                <a href="#" class="location-btn">Store TUKU Coffee</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <p class="tagline">Toko Kopi Tuku terdekat maka group</p>
+                    <p class="copy">ⓒ2024 PT Karya Tetangga Tuku.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Info TUKU</h4>
+                    <ul>
+                        <li><a href="#">Tentang</a></li>
+                        <li><a href="#">Produk</a></li>
+                        <li><a href="#">Lokasi Toko</a></li>
+                        <li><a href="#">Surat Kabar</a></li>
+                        <li><a href="#">Galeri</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h4>Jaga ikatan pertetanggaan!</h4>
+                    <div class="legal-links">
+                        <a href="#">syarat dan ketentuan</a>
+                        <a href="#">kebijakan privasi</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
